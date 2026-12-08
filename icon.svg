@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0B1220"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" stroke="#1E293B" stroke-width="4"/>
+  <!-- Outer subtle teal ring -->
+  <circle cx="256" cy="256" r="176" fill="#0F172A" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="6"/>
+  <!-- Sleek Smartphone Silhouette -->
+  <rect x="172" y="108" width="168" height="296" rx="28" fill="#134E4A" stroke="#5EEAD4" stroke-width="12"/>
+  <!-- Screen inset -->
+  <rect x="192" y="136" width="128" height="224" rx="14" fill="#0B1220"/>
+  <!-- Speaker notch -->
+  <rect x="232" y="118" width="48" height="8" rx="4" fill="#5EEAD4" fill-opacity="0.8"/>
+  <!-- Ledger bars & rising profit mark on screen -->
+  <rect x="212" y="166" width="88" height="14" rx="7" fill="#5EEAD4"/>
+  <rect x="212" y="196" width="56" height="10" rx="5" fill="#99F6E4" fill-opacity="0.7"/>
+  <path d="M214 292 L242 264 L264 280 L298 238" stroke="#5EEAD4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="298" cy="238" r="9" fill="#CCFBF1"/>
+  <!-- Home indicator -->
+  <rect x="230" y="376" width="52" height="8" rx="4" fill="#5EEAD4" fill-opacity="0.75"/>
+</svg>
