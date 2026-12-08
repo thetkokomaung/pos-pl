@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "ပြုံးလေး Mobile Admin",
+  "short_name": "PyoneLayPOS",
+  "description": "Retail, repair, and IC parts inventory management admin panel for ပြုံးလေး Mobile with real-time Firebase sync.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
